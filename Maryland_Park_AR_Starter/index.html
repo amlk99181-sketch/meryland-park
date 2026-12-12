@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174b35">
+  <title>Maryland Park | عالم الحيوانات</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.0.0/model-viewer.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brandmark">M</div>
+    <div><strong>MARYLAND PARK</strong><small>اكتشف عالم الحيوانات</small></div>
+    <span class="tag">AR EXPERIENCE</span>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow">تجربة تفاعلية في الميريلاند</div>
+      <h1>قابل أصحابنا<br><em>الحيوانات!</em></h1>
+      <p>اختار حيوانك، اسمع حكايته، وشوفه قدامك بتقنية الواقع المعزز.</p>
+      <div class="hero-pills"><span>✦ مجسمات ثلاثية الأبعاد</span><span>✦ حكايات بالمصري</span><span>✦ تجربة AR</span></div>
+    </section>
+    <section class="experience">
+      <div class="section-heading">
+        <div><span class="eyebrow">اختار صاحبك</span><h2>مين حابب تقابل؟</h2></div>
+        <span class="count">06 حيوانات</span>
+      </div>
+      <div class="animal-grid" id="animalGrid"></div>
+      <div class="viewer-card">
+        <div class="viewer-head">
+          <div><span class="eyebrow">صاحبك الجديد</span><h2 id="animalName">الكلب لولو</h2></div>
+          <span class="live-dot">3D MODEL</span>
+        </div>
+        <model-viewer id="animalViewer" src="assets/dog.glb" alt="مجسم ثلاثي الأبعاد لحيوان" camera-controls auto-rotate rotation-per-second="18deg" shadow-intensity="1" exposure="1" ar ar-modes="webxr scene-viewer quick-look" ar-scale="auto">
+          <div slot="progress-bar" class="progress"><span></span></div>
+          <button slot="ar-button" class="ar-native">افتح في الواقع المعزز <b>↗</b></button>
+        </model-viewer>
+        <div class="viewer-actions">
+          <button class="primary" id="arButton">شوفه في المكان الحقيقي <span>↗</span></button>
+          <button class="secondary" id="voiceButton">اسمعني بتكلم <span>🔊</span></button>
+        </div>
+        <p class="ar-hint" id="arHint">افتحي الصفحة من موبايلك واضغطي زر الواقع المعزز. لازم تسمحي باستخدام الكاميرا لو ظهرت رسالة.</p>
+        <div class="story">
+          <span class="story-label">أنا بحكيلك عن نفسي</span>
+          <p id="animalStory"></p>
+        </div>
+      </div>
+    </section>
+    <section class="how">
+      <h2>تجربتك سهلة جدًا</h2>
+      <div class="steps"><div><b>01</b><strong>اختار حيوان</strong><small>من القائمة اللي فوق</small></div><div><b>02</b><strong>اسمع حكايته</strong><small>بصوت عربي من جهازك</small></div><div><b>03</b><strong>شوفه حواليك</strong><small>افتح تجربة الواقع المعزز</small></div></div>
+    </section>
+  </main>
+  <footer>MARYLAND PARK <span>·</span> DISCOVER · PLAY · LEARN</footer>
+  <script src="app.js"></script>
+</body>
+</html>
